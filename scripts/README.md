@@ -1,0 +1,3 @@
+# Scripts Directory
+
+This folder is part of the Texas Legal RAG scaffold.

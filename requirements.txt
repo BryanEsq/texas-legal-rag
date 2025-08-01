@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+openai
+pinecone-client
+google-cloud-storage
+anthropic
+pydantic
+python-dotenv
+unstructured
+tiktoken
+httpx
+jinja2
+pdfminer.six
